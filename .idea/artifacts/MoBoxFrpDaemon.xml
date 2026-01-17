@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="MoBoxFrpDaemon">
+    <output-path>$PROJECT_DIR$/out/artifacts/MoBoxFrpDaemon</output-path>
+    <root id="archive" name="MoBoxFrpDaemon.jar">
+      <element id="module-output" name="MoBoxFrpDaemon" />
+    </root>
+  </artifact>
+</component>
